@@ -44,4 +44,9 @@ http://github.com - automatic!
 ```
 
 Click [here](https://guides.github.com/features/mastering-markdown/) for full syntax guide.
-Clikc [here](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md) for Emoji Cheat Sheet!
+Click [here](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md) for Emoji Cheat Sheet!
+
+# Github Pages
+Github is able to host static HTML pages. There are two platforms that can be used to host pages: one is from the user site which can be accessed via: http://*username*.github.io/, and the other is from the project site which can be accessed via http://*username*.github.io/*repository*/. Click [here](https://pages.github.com/) for more information. Below are some instructions on the second method of hosting html from a project.
+## Create a **gh-pages** branch
+## Push branch
