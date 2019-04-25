@@ -1,1 +1,1 @@
-This is the documentation page
+This is the documentation page.
