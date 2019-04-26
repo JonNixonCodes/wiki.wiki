@@ -48,5 +48,15 @@ Click [here](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md
 
 # Github Pages
 Github is able to host static HTML pages. There are two platforms that can be used to host pages: one is from the user site which can be accessed via: http://*username*.github.io/, and the other is from the project site which can be accessed via http://*username*.github.io/*repository*/. Click [here](https://pages.github.com/) for more information. Below are some instructions on the second method of hosting html from a project.
-## Create a **gh-pages** branch
-## Push branch
+## Create gh-pages Branch
+Create *gh-pages* orphan branch.
+```
+git checkout --orphan gh-pages
+```
+## Checkout gh-pages Branch
+Checkout *gh-pages* branch if it already exists.
+## Add Static HTML Content
+## Push to GitHub
+```
+git push --set-upstream origin gh-pages
+```
