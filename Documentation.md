@@ -55,8 +55,27 @@ git checkout --orphan gh-pages
 ```
 ## Checkout gh-pages Branch
 Checkout *gh-pages* branch if it already exists.
+```
+git checkout -b gh-pages
+```
 ## Add Static HTML Content
 ## Push to GitHub
 ```
 git push --set-upstream origin gh-pages
+```
+# Git: Resolve Merge Conflicts
+Click [here](https://stackoverflow.com/questions/161813/how-to-resolve-merge-conflicts-in-git) for more information.
+## 1a. Checkout Local Version
+```
+git checkout --ours <file>
+```
+## 1b. Checkout Other Version
+```
+git checkout --theirs <file>
+```
+## 2. Add, Commit, Push Changes
+```
+git add <file>
+git commit -m <commit-message>
+git push origin master
 ```
