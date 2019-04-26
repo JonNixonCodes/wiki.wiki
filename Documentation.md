@@ -47,6 +47,4 @@ Click [here](https://guides.github.com/features/mastering-markdown/) for full sy
 Click [here](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md) for Emoji Cheat Sheet!
 
 # Github Pages
-Github is able to host static HTML pages. There are two platforms that can be used to host pages: one is from the user site which can be accessed via: http://*username*.github.io/, and the other is from the project site which can be accessed via http://*username*.github.io/*repository*/. Click [here](https://pages.github.com/) for more information. Below are some instructions on the second method of hosting html from a project.
-## Create a **gh-pages** branch
-## Push branch
+Github is able to host static HTML pages. Click [here](https://pages.github.com/) for more information on github pages. Click [here](https://stackoverflow.com/questions/8446218/how-to-see-an-html-page-on-github-as-a-normal-rendered-html-page-to-see-preview) for information on how to host HTML from a project repository.
