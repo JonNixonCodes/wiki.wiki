@@ -49,7 +49,7 @@ Click [here](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md
 # Github Pages
 Github is able to host static HTML pages. Click [here](https://help.github.com/en/articles/creating-project-pages-using-the-command-line) or [here](https://stackoverflow.com/questions/8446218/how-to-see-an-html-page-on-github-as-a-normal-rendered-html-page-to-see-preview) for more information.
 ## Create gh-pages Branch
-Create *gh-pages* orphan branch.
+Create *gh-pages* [orphan branch](https://bugfactory.io/2016/02/12/orphaned-brachnes-in-git/).
 ```
 git checkout --orphan gh-pages
 ```
