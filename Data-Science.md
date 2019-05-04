@@ -25,5 +25,5 @@
 ***
 Resources:
 * [Classification algorithms](https://towardsdatascience.com/types-of-machine-learning-algorithms-you-should-know-953a08248861)
-* [Time-series algorithms] (https://www.datascience.com/blog/time-series-forecasting-machine-learning-differences)
+* [Time-series algorithms](https://www.datascience.com/blog/time-series-forecasting-machine-learning-differences)
 
